@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "375223363610",
+    "firebase_url": "https://fishdrying-c624a-default-rtdb.firebaseio.com",
+    "project_id": "fishdrying-c624a",
+    "storage_bucket": "fishdrying-c624a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:375223363610:android:b330ef37232067e2a289a3",
+        "android_client_info": {
+          "package_name": "com.example.fishdrying"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDALoJs-IcAmzupPs-LVPSuSsXJRp7bz6w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
